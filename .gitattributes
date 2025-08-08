@@ -1,0 +1,7 @@
+# This file is used to define attributes for paths in the repository.
+# In this case, we want to ensure that all text files use LF line endings.
+# If left unspecified, Git will use the system's default line endings,
+# which is a common source of issues especially for Windows users.
+#
+# See https://docs.github.com/en/get-started/getting-started-with-git/configuring-git-to-handle-line-endings
+* text=auto eol=lf
